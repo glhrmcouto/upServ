@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perfil</title>
+<link rel="stylesheet" href="../css/perfilContratante.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <a href="javascript:history.back()" class="back-link">
+            <i class="fa-solid fa-arrow-left"></i>
+        </a>
+
+        <div class="logo">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            Upserv
+        </div>
+
+        <i class="fa-regular fa-bell"></i>
+    </header>
+
+    <div class="profile-card">
+
+        <div class="avatar">
+            <img src="https://i.pravatar.cc/200" alt="">
+            <span class="online"></span>
+        </div>
+
+        <h2>Arthur</h2>
+
+        <div class="badge">
+            CONTRATANTE VERIFICADO
+        </div>
+
+    </div>
+
+    <div class="stats">
+
+        <div class="card">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <h3>42</h3>
+            <p>Pedidos Realizados</p>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-star"></i>
+            <h3>4.9</h3>
+            <p>Avaliação Média</p>
+        </div>
+
+    </div>
+
+    <div class="rewards">
+
+        <div>
+            <small>MEMBRO PRO</small>
+            <h4>Upserv Rewards</h4>
+            <p>Próximo resgate em 150 pts</p>
+        </div>
+
+        <div class="progress">
+            85%
+        </div>
+
+    </div>
+
+    <div class="section-title">
+        <span>Pedidos Ativos</span>
+        <a href="#">Ver todos</a>
+    </div>
+
+    <div class="service-card">
+
+        <div class="service-header">
+            <h4>Manutenção Elétrica</h4>
+            <span class="status blue">
+                EM PROCESSO
+            </span>
+        </div>
+
+        <p>Residencial • São Paulo</p>
+
+        <div class="worker">
+            <img src="https://i.pravatar.cc/50?img=12">
+            <div>
+                <strong>Profissional</strong>
+                <small>Roberto Silva</small>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="service-card">
+
+        <div class="service-header">
+            <h4>Limpeza Pós-Obra</h4>
+            <span class="status orange">
+                AGENDADO
+            </span>
+        </div>
+
+        <p>Comercial • Pinheiros</p>
+
+        <div class="worker">
+            <img src="https://i.pravatar.cc/50?img=15">
+            <div>
+                <strong>Profissional</strong>
+                <small>Juliana Costa</small>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="menu">
+
+        <a href="#">
+            <i class="fa-solid fa-gear"></i>
+            Configurações
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-location-dot"></i>
+            Endereços Salvos
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-credit-card"></i>
+            Métodos de Pagamento
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+        <a href="#">
+            <i class="fa-solid fa-circle-question"></i>
+            Ajuda
+            <i class="fa-solid fa-chevron-right"></i>
+        </a>
+
+    </div>
+
+    <button class="logout" onclick="localStorage.removeItem('authenticated'); window.location.href='login.html';">
+        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+        SAIR DA CONTA
+    </button>
+
+    <nav class="bottom-nav">
+
+        <a href="homeContratante.html">
+            <i class="fa-solid fa-house"></i>
+            <span>Home</span>
+        </a>
+
+        <a href="trabalhos.html">
+            <i class="fa-solid fa-search"></i>
+            <span>Buscar</span>
+        </a>
+
+        <a href="servicos.html">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <span>Serviços</span>
+        </a>
+
+        <a class="active" href="perfilContratante.html">
+            <i class="fa-solid fa-user"></i>
+            <span>Perfil</span>
+        </a>
+
+    </nav>
+
+</div>
+
+</body>
+</html>

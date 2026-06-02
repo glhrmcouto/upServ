@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="logo-area">
+        <img src="logo.png" class="logo">
+
+        <div class="logo-title">
+            Upserv
+        </div>
+
+        <div class="logo-sub">
+            Entre e conecte serviços
+        </div>
+    </div>
+
+    <div class="form-area">
+
+        <label class="label">
+            Seu e-mail
+        </label>
+
+        <input
+            type="email"
+            id="email"
+            class="input"
+            placeholder="nome@email.com"
+            value="usuario@upserv.com">
+
+        <div class="row">
+            <label class="label">
+                Senha
+            </label>
+
+            <a href="recuperarSenha.html" class="link">
+                PERDEU A SENHA?
+            </a>
+        </div>
+
+        <input
+            type="password"
+            id="password"
+            class="input"
+            placeholder="••••••••"
+            value="123456">
+
+        <button type="button" class="btn" onclick="handleLogin()">
+            Log in
+        </button>
+
+        <div class="footer-text">
+            Não tem uma conta?
+            <a href="cadastro.html">
+                Criar Conta
+            </a>
+        </div>
+
+        <div class="footer-text" style="font-size:13px;line-height:1.5;margin-top:10px;color:#b8d0ff;">
+            Use <strong>usuario@upserv.com</strong> / <strong>123456</strong> para acessar e depois escolha o perfil.
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    function handleLogin() {
+        const email = document.getElementById('email').value.trim().toLowerCase();
+        const password = document.getElementById('password').value;
+
+        if (email === 'usuario@upserv.com' && password === '123456') {
+            localStorage.setItem('authenticated', 'true');
+            window.location.href = 'escolhaPerfil.html';
+            return;
+        }
+
+        alert('Credenciais inválidas. Use usuario@upserv.com / 123456.');
+    }
+</script>
+
+</body>
+</html>
