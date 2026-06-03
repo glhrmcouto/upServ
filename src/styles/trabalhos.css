@@ -1,0 +1,239 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.page-trabalhos{
+    min-height:100vh;
+    background:linear-gradient(180deg,#081424 0%,#041022 100%);
+    color:#eef4ff;
+}
+
+.page{
+    width:100%;
+    max-width:420px;
+    margin:0 auto;
+    padding:20px 16px 90px;
+}
+
+.topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    margin-bottom:20px;
+}
+
+.topbar-left{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.topbar-back,
+.topbar-icon{
+    width:44px;
+    height:44px;
+    display:grid;
+    place-items:center;
+    border-radius:16px;
+    background:rgba(255,255,255,.08);
+    color:#fff;
+    text-decoration:none;
+}
+
+.topbar-title{
+    font-size:18px;
+    font-weight:700;
+}
+
+.search-area{
+    display:flex;
+    gap:12px;
+    margin-bottom:18px;
+}
+
+.search-box{
+    flex:1;
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:14px 16px;
+    border-radius:18px;
+    background:rgba(255,255,255,.06);
+    color:#bfd0ee;
+}
+
+.search-box i{
+    font-size:16px;
+    color:#9db3d4;
+}
+
+.search-box input{
+    width:100%;
+    border:none;
+    outline:none;
+    background:transparent;
+    color:#eef4ff;
+    font-size:14px;
+}
+
+.search-box input::placeholder{
+    color:#8fa7c3;
+}
+
+.filter-btn{
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:16px;
+    background:rgba(255,255,255,.08);
+    color:#fff;
+    cursor:pointer;
+}
+
+.chips-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:18px;
+}
+
+.chip{
+    padding:10px 14px;
+    border:none;
+    border-radius:999px;
+    background:rgba(255,255,255,.06);
+    color:#c7d4ef;
+    font-size:12px;
+    cursor:pointer;
+}
+
+.chip.active{
+    background:linear-gradient(90deg,#456bff,#88b6ff);
+    color:#0f2147;
+}
+
+.content{
+    display:grid;
+    gap:18px;
+}
+
+.job-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px;
+    overflow:hidden;
+    box-shadow:0 24px 60px rgba(0,0,0,.2);
+}
+
+.job-card.urgent{
+    border-color:rgba(255,86,86,.2);
+}
+
+.card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:12px;
+    padding:18px 18px 0;
+}
+
+.label{
+    display:inline-block;
+    margin-bottom:10px;
+    padding:6px 12px;
+    border-radius:999px;
+    background:rgba(108,146,255,.12);
+    color:#b8cdf7;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.job-card.urgent .label{
+    background:rgba(255,86,86,.16);
+    color:#ffd4d4;
+}
+
+.card-header h2{
+    font-size:18px;
+    margin:0;
+    line-height:1.2;
+}
+
+.tag{
+    font-size:12px;
+    font-weight:700;
+    color:#fff;
+    background:#ff5f66;
+    padding:8px 12px;
+    border-radius:14px;
+    white-space:nowrap;
+}
+
+.card-body{
+    padding:16px 18px 0;
+    display:grid;
+    gap:10px;
+}
+
+.price{
+    font-weight:700;
+    font-size:15px;
+    color:#fff;
+}
+
+.meta{
+    font-size:13px;
+    color:#9cb1d7;
+}
+
+.details-btn{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:100%;
+    margin:18px 0px 20px;
+    padding:14px 0;
+    border:none;
+    border-radius:0px;
+    background:linear-gradient(90deg,#5e80ff,#89b5ff);
+    color:#081941;
+    text-decoration:none;
+    font-weight:700;
+}
+
+.bottom-nav{
+    position:fixed;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:100%;
+    max-width:420px;
+    background:rgba(3,11,24,.96);
+    border-top:1px solid rgba(255,255,255,.08);
+    display:flex;
+    justify-content:space-around;
+    padding:14px 0;
+}
+
+.bottom-nav a{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:6px;
+    color:#9db3dc;
+    text-decoration:none;
+    font-size:11px;
+}
+
+.bottom-nav a.active,
+.bottom-nav a:hover{
+    color:#fff;
+}
+
+.bottom-nav i{
+    font-size:18px;
+}
